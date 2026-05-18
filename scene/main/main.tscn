@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dvx1yl2tvnk7g"]
+
+[ext_resource type="PackedScene" uid="uid://cewovdqvcphf3" path="res://scene/main/game.tscn" id="1_6vuhr"]
+[ext_resource type="PackedScene" uid="uid://0w3r4ht6loqx" path="res://scene/main/menu.tscn" id="2_a0c6e"]
+[ext_resource type="PackedScene" uid="uid://dpfmpeiyqbsdi" path="res://scene/main/audio.tscn" id="3_qtsyf"]
+
+[node name="main" type="Node2D" unique_id=533985154]
+
+[node name="game" parent="." unique_id=2119774466 instance=ExtResource("1_6vuhr")]
+
+[node name="menu" parent="." unique_id=1075462859 instance=ExtResource("2_a0c6e")]
+
+[node name="audio" parent="." unique_id=1406091965 instance=ExtResource("3_qtsyf")]
